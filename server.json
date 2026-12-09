@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.giulianobr/linqes-mcp",
   "title": "Linq.es MCP Server",
-  "description": "Manage Link-in-Bio pages, /s/ shortlinks, UTM tags, analytics, and captured leads on Linq.es.",
-  "version": "1.0.0",
+  "description": "Manage Linq.es Link-in-Bio pages, Book Shelves, Property Cards, /s/ shortlinks, analytics & leads.",
+  "version": "1.1.0",
   "websiteUrl": "https://linq.es/integrations/mcp",
   "repository": {
     "url": "https://github.com/giulianobr/linqes-mcp",

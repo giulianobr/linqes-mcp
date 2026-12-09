@@ -1,7 +1,7 @@
 {
   "name": "linqes-mcp",
-  "version": "1.0.0",
-  "description": "Connect Claude Code to the remote Linq.es Streamable HTTP MCP server (https://linq.es/mcp) to manage Link-in-Bio profiles, /s/ shortlinks, GA4 UTM tags, click analytics, and captured leads.",
+  "version": "1.1.0",
+  "description": "Connect Claude Code to the remote Linq.es Streamable HTTP MCP server (https://linq.es/mcp) with 22 tools to manage Link-in-Bio profiles, sections, themes, QR Posters, Author Book Shelves (ISBN lookup), Realtor Property Cards, /s/ shortlinks, GA4 UTM tags, click analytics, and captured leads.",
   "author": {
     "name": "Team Linq.es",
     "email": "hello@linq.es",

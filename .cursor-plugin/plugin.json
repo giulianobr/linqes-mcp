@@ -2,8 +2,8 @@
   "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
   "name": "linqes-mcp",
   "displayName": "Linq.es MCP Server",
-  "version": "1.0.0",
-  "description": "Manage Link-in-Bio profiles, /s/ shortlinks, GA4 UTM parameters, click analytics, and captured leads via https://linq.es/mcp.",
+  "version": "1.1.0",
+  "description": "Manage Link-in-Bio profiles, sections, themes, QR Posters, Author Book Shelves (ISBN lookup), Realtor Property Cards, /s/ shortlinks, GA4 UTM parameters, click analytics, and captured leads via https://linq.es/mcp (22 tools).",
   "author": {
     "name": "Team Linq.es",
     "email": "hello@linq.es",
